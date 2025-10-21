@@ -1,0 +1,3 @@
+# Hajó létrehozása 10,0 rakétával és 1,0 hibalehetőséggel
+GT4500,10,1,10,0
+TORPEDO,SINGLE #mivel hiba ezért nem próbálja a másikat

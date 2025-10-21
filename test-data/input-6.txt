@@ -1,0 +1,3 @@
+# Hajó létrehozása 0,10 rakétával és 0,0 hibalehetőséggel
+GT4500,0,0,10,0
+TORPEDO,ALL # amelyikben van az tüzel tehát a második fog
