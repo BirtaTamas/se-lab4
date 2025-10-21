@@ -1,0 +1,4 @@
+# Hajó létrehozva 1,1 torpedóval 0,0 hibalehetőséggel
+GT4500,1,0,1,0
+TORPEDO,SINGLE # primary-ből kellene lőni
+TORPEDO,SINGLE # secondary-ből kellene lőni

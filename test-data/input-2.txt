@@ -1,0 +1,4 @@
+# Hajó létrehozása 2,0 rakétával és 0,0 hibalehetőséggel
+GT4500,2,0,0,0
+TORPEDO,SINGLE #primary tüzel
+TORPEDO,SINGLE #secondarynak kéne, de mivel az üres ezért primary
